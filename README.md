@@ -40,11 +40,15 @@ modelar bancos de dados e construir APIs que funcionam de forma clara e confiáv
 ## 🚀 Projetos em destaque
 
 ### SoulPass
+preenchimento em andamento...
+
 Aplicação de terminal em **Python** integrada a banco de dados **Oracle**, com [funcionalidades: cadastro, consulta, etc.].
 **Tecnologias:** Python, Oracle, SQL
 🔗 [Repositório](COLE_O_LINK)
 
 ### Sistema de ingressos
+preenchimento em andamento...
+
 Sistema em **Java** para gerenciamento de ingressos, usando **herança e polimorfismo**
 para organizar os tipos de ingresso e calcular valores sem repetir código.
 **Tecnologias:** Java
