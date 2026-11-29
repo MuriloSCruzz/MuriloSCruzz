@@ -29,7 +29,7 @@
       <circle class="b2" cx="420" cy="210" r="80" fill="#14b8a6" opacity=".6"/>
       <circle class="b3" cx="800" cy="50" r="90" fill="#f472b6" opacity=".5"/>
     </g>
-    <text class="t name" x="60" y="115">Murilo</text>
+    <text class="t name" x="60" y="115">Murilo Santos da Cruz</text>
     <text class="t sub" x="62" y="155">Desenvolvedor Backend em formação</text>
     <text class="t tags" x="62" y="195">JAVA · JAVASCRIPT · PYTHON</text>
   </g>
