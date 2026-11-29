@@ -1,1 +1,30 @@
+<svg width="900" height="340" viewBox="0 0 900 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Resposta de API com o perfil de Murilo: estudante de Análise e Desenvolvimento de Sistemas na FIAP, foco em backend, linguagens Java, JavaScript e Python">
+  <style>
+    .m{font-family:'SF Mono',Consolas,'Courier New',monospace;font-size:19px}
+    .k{fill:#7dd3fc}
+    .s{fill:#fcd34d}
+    .b{fill:#94a3b8}
+    .l{animation:show .5s ease-out both}
+    @keyframes show{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.6s ease-out infinite}
+    @keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(3);opacity:0}}
+  </style>
+  <rect width="900" height="340" rx="14" fill="#0b1020" stroke="#312e81" stroke-width="2"/>
+  <rect width="900" height="52" rx="14" fill="#1e1b4b"/>
+  <rect y="38" width="900" height="14" fill="#1e1b4b"/>
+  <rect x="24" y="14" width="64" height="26" rx="6" fill="#065f46"/>
+  <text x="56" y="33" text-anchor="middle" class="m" style="font-size:15px;font-weight:700" fill="#a7f3d0">GET</text>
+  <text x="104" y="33" class="m" style="font-size:17px" fill="#e0e7ff">/api/murilo</text>
+  <circle class="pulse" cx="760" cy="27" r="6" fill="#22c55e"/>
+  <circle cx="760" cy="27" r="6" fill="#22c55e"/>
+  <text x="780" y="33" class="m" style="font-size:16px;font-weight:700" fill="#86efac">200 OK</text>
 
+  <g class="l" style="animation-delay:.2s"><text class="m b" x="30" y="95">{</text></g>
+  <g class="l" style="animation-delay:.4s"><text class="m" x="60" y="126"><tspan class="k">"nome"</tspan><tspan class="b">: </tspan><tspan class="s">"Murilo"</tspan><tspan class="b">,</tspan></text></g>
+  <g class="l" style="animation-delay:.6s"><text class="m" x="60" y="156"><tspan class="k">"curso"</tspan><tspan class="b">: </tspan><tspan class="s">"Engenharia de Software"</tspan><tspan class="b">,</tspan></text></g>
+  <g class="l" style="animation-delay:.8s"><text class="m" x="60" y="186"><tspan class="k">"instituicao"</tspan><tspan class="b">: </tspan><tspan class="s">"FIAP"</tspan><tspan class="b">,</tspan></text></g>
+  <g class="l" style="animation-delay:1s"><text class="m" x="60" y="216"><tspan class="k">"foco"</tspan><tspan class="b">: </tspan><tspan class="s">"Backend"</tspan><tspan class="b">,</tspan></text></g>
+  <g class="l" style="animation-delay:1.2s"><text class="m" x="60" y="246"><tspan class="k">"linguagens"</tspan><tspan class="b">: [</tspan><tspan class="s">"Java"</tspan><tspan class="b">, </tspan><tspan class="s">"JavaScript"</tspan><tspan class="b">, </tspan><tspan class="s">"Python"</tspan><tspan class="b">],</tspan></text></g>
+  <g class="l" style="animation-delay:1.4s"><text class="m" x="60" y="276"><tspan class="k">"buscando"</tspan><tspan class="b">: </tspan><tspan class="s">"estágio em desenvolvimento"</tspan></text></g>
+  <g class="l" style="animation-delay:1.6s"><text class="m b" x="30" y="312">}</text></g>
+</svg>
