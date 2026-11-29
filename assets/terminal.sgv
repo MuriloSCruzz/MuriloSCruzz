@@ -1,1 +1,34 @@
+<svg width="900" height="340" viewBox="0 0 900 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Terminal: murilo, estudante de Engenharia de Software na FIAP, stack java, javascript, python, sql, git, objetivo estágio em backend">
+  <style>
+    .m{font-family:'SF Mono',Consolas,'Courier New',monospace;font-size:19px}
+    .pr{fill:#2dd4bf}
+    .cmd{fill:#f8fafc}
+    .out{fill:#c4b5fd}
+    .ok{fill:#86efac}
+    .l{animation:show .6s ease-out both}
+    @keyframes show{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:translateX(0)}}
+    .cur{fill:#2dd4bf;animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+  </style>
+  <rect width="900" height="340" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect width="900" height="44" rx="14" fill="#161b22"/>
+  <rect y="30" width="900" height="14" fill="#161b22"/>
+  <circle cx="28" cy="22" r="7" fill="#ff5f56"/>
+  <circle cx="52" cy="22" r="7" fill="#ffbd2e"/>
+  <circle cx="76" cy="22" r="7" fill="#27c93f"/>
+  <text x="450" y="28" text-anchor="middle" class="m" style="font-size:14px" fill="#8b949e">murilo@backend: ~</text>
 
+  <g class="l" style="animation-delay:.5s"><text class="m" x="30" y="90"><tspan class="pr">$ </tspan><tspan class="cmd">whoami</tspan></text></g>
+  <g class="l" style="animation-delay:1.5s"><text class="m out" x="30" y="120">murilo · estudante de Análise e Desenvolvimento de Sistemas @ FIAP</text></g>
+
+  <g class="l" style="animation-delay:2.6s"><text class="m" x="30" y="165"><tspan class="pr">$ </tspan><tspan class="cmd">cat stack.txt</tspan></text></g>
+  <g class="l" style="animation-delay:3.6s"><text class="m out" x="30" y="195">java · javascript · python · sql · git</text></g>
+
+  <g class="l" style="animation-delay:4.7s"><text class="m" x="30" y="240"><tspan class="pr">$ </tspan><tspan class="cmd">./objetivo.sh</tspan></text></g>
+  <g class="l" style="animation-delay:5.7s"><text class="m ok" x="30" y="270">estágio em desenvolvimento backend ✔</text></g>
+
+  <g class="l" style="animation-delay:6.7s">
+    <text class="m pr" x="30" y="310">$</text>
+    <rect class="cur" x="50" y="294" width="11" height="20"/>
+  </g>
+</svg>
