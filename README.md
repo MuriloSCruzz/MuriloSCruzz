@@ -52,5 +52,5 @@ para organizar os tipos de ingresso e calcular valores sem repetir código.
 
 ## 📫 Contato
 
-- 💼 [LinkedIn](COLE_SEU_LINK)
-- ✉️ [seu-email@exemplo.com](mailto:seu-email@exemplo.com)
+- 💼 LinkedIn: https://www.linkedin.com/in/murilo-cruz-b808363b3/
+- ✉️ Email: cruzmurilo23@gmal.com
