@@ -1,1 +1,38 @@
+<svg width="900" height="220" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fluxo de uma requisição: cliente envia para a API, que consulta o banco de dados e devolve a resposta">
+  <style>
+    .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+    .box{fill:#111827;stroke-width:2}
+    .title{font-size:20px;font-weight:700;fill:#f8fafc}
+    .desc{font-size:14px;fill:#94a3b8}
+    .cap{font-size:14px;fill:#a5b4fc;letter-spacing:1px}
+    .glow{animation:glow 3.2s ease-in-out infinite}
+    @keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+  </style>
+  <rect width="900" height="220" rx="14" fill="#0b1020"/>
 
+  <line x1="240" y1="90" x2="360" y2="90" stroke="#1f2a44" stroke-width="2" stroke-dasharray="4 6"/>
+  <line x1="240" y1="110" x2="360" y2="110" stroke="#1f2a44" stroke-width="2" stroke-dasharray="4 6"/>
+  <line x1="540" y1="90" x2="660" y2="90" stroke="#1f2a44" stroke-width="2" stroke-dasharray="4 6"/>
+  <line x1="540" y1="110" x2="660" y2="110" stroke="#1f2a44" stroke-width="2" stroke-dasharray="4 6"/>
+
+  <g class="glow">
+    <rect class="box" x="60" y="60" width="180" height="80" rx="14" stroke="#38bdf8"/>
+    <rect class="box" x="360" y="60" width="180" height="80" rx="14" stroke="#a78bfa"/>
+    <rect class="box" x="660" y="60" width="180" height="80" rx="14" stroke="#f472b6"/>
+  </g>
+  <text class="t title" x="150" y="97">Cliente</text>
+  <text class="t desc" x="150" y="120">navegador / app</text>
+  <text class="t title" x="450" y="97">API</text>
+  <text class="t desc" x="450" y="120">Java · Node · Python</text>
+  <text class="t title" x="750" y="97">Banco de dados</text>
+  <text class="t desc" x="750" y="120">Oracle · SQL</text>
+
+  <!-- requisições (ida) -->
+  <circle r="5" fill="#2dd4bf"><animateMotion dur="1.6s" repeatCount="indefinite" path="M240,90 L360,90"/></circle>
+  <circle r="5" fill="#2dd4bf"><animateMotion dur="1.6s" begin="0.8s" repeatCount="indefinite" path="M540,90 L660,90"/></circle>
+  <!-- respostas (volta) -->
+  <circle r="5" fill="#f9a8d4"><animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite" path="M660,110 L540,110"/></circle>
+  <circle r="5" fill="#f9a8d4"><animateMotion dur="1.6s" begin="1.2s" repeatCount="indefinite" path="M360,110 L240,110"/></circle>
+
+  <text class="t cap" x="450" y="190">REQUISIÇÃO → REGRA DE NEGÓCIO → PERSISTÊNCIA → RESPOSTA</text>
+</svg>
