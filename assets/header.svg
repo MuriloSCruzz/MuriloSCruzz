@@ -1,1 +1,36 @@
-
+<svg width="900" height="240" viewBox="0 0 900 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Murilo, desenvolvedor Backend em formação">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#1a1033"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <clipPath id="clip"><rect width="900" height="240" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .b1{animation:m1 9s ease-in-out infinite alternate}
+    .b2{animation:m2 11s ease-in-out infinite alternate}
+    .b3{animation:m3 13s ease-in-out infinite alternate}
+    @keyframes m1{to{transform:translate(260px,50px)}}
+    @keyframes m2{to{transform:translate(220px,-70px)}}
+    @keyframes m3{to{transform:translate(-300px,70px)}}
+    .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+    .name{font-size:58px;font-weight:700;fill:#ffffff;animation:in 1.2s ease-out both}
+    .sub{font-size:24px;fill:#ddd6fe;animation:in 1.2s .4s ease-out both}
+    .tags{font-size:16px;fill:#5eead4;letter-spacing:4px;animation:in 1.2s .8s ease-out both}
+    @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="900" height="240" fill="url(#bg)"/>
+    <g filter="url(#blur)">
+      <circle class="b1" cx="120" cy="60" r="90" fill="#7c3aed" opacity=".75"/>
+      <circle class="b2" cx="420" cy="210" r="80" fill="#14b8a6" opacity=".6"/>
+      <circle class="b3" cx="800" cy="50" r="90" fill="#f472b6" opacity=".5"/>
+    </g>
+    <text class="t name" x="60" y="115">Murilo</text>
+    <text class="t sub" x="62" y="155">Desenvolvedor Backend em formação</text>
+    <text class="t tags" x="62" y="195">JAVA · JAVASCRIPT · PYTHON</text>
+  </g>
+</svg>
