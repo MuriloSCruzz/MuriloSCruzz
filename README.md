@@ -1,42 +1,56 @@
-<h1 align="center">Olá, eu sou o Murilo Santos da Cruz 👋</h1>
-<p align="center">
-  Estudante de Analise e Desenvolvimento de Sistemas na FIAP · Foco em Backend · Java • JavaScript • Python
-</p>
+<div align="center">
+  <img src="assets/header.svg" alt="Murilo Santos da Cruz, desenvolvedor Backend em formação" width="100%">
+</div>
 
----
+<br>
+
+<div align="center">
+  <img src="assets/skills.svg" alt="Tecnologias: Java, JavaScript, Python, Node.js, SQL, Oracle, Git, APIs REST, POO, React, TypeScript e Tailwind" width="100%">
+</div>
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante de ADS na FIAP e meu foco é **desenvolvimento Backend**.
-Gosto de organizar regras de negócio em código limpo, modelar bancos de dados
-e construir APIs que funcionam de forma clara e confiável.
+Sou Murilo Santos da Cruz, estudante de **Análise e Desenvolvimento de Sistemas** na **FIAP**,
+com foco em **desenvolvimento Backend**. Gosto de organizar regras de negócio em código limpo,
+modelar bancos de dados e construir APIs que funcionam de forma clara e confiável.
 
 - 🔭 Atualmente desenvolvendo: 
 - 🌱 Estudando: **Spring Boot, APIs REST, testes automatizados**
 - 🎯 Objetivo: **estágio em desenvolvimento Backend**
 - 🤝 Aberto a: **colaborações, projetos open source e troca de conhecimento**
 
-## 🛠️ Tecnologias
+<div align="center">
+  <img src="assets/terminal.svg" alt="Terminal: Murilo, estudante de Análise e Desenvolvimento de Sistemas na FIAP, stack Java, JavaScript, Python, SQL e Git" width="100%">
+</div>
 
-**Linguagens principais**
+## 🧬 Meu perfil em formato de API
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Backend e dados**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Ferramentas**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<div align="center">
+  <img src="assets/api.svg" alt="Resposta de API com o perfil de Murilo" width="100%">
+</div>
 
 **Base em front-end:** React · TypeScript · Tailwind CSS
 
+## 🔄 Como eu penso um sistema
+
+<div align="center">
+  <img src="assets/flow.svg" alt="Fluxo de uma requisição entre cliente, API e banco de dados" width="100%">
+</div>
+
 ## 🚀 Projetos em destaque
 
-###
+### SoulPass
+Aplicação de terminal em **Python** integrada a banco de dados **Oracle**, com [funcionalidades: cadastro, consulta, etc.].
+**Tecnologias:** Python, Oracle, SQL
+🔗 [Repositório](COLE_O_LINK)
+
+### Sistema de ingressos
+Sistema em **Java** para gerenciamento de ingressos, usando **herança e polimorfismo**
+para organizar os tipos de ingresso e calcular valores sem repetir código.
+**Tecnologias:** Java
+🔗 [Repositório](COLE_O_LINK)
+
+## 📫 Contato
+
+- 💼 [LinkedIn](COLE_SEU_LINK)
+- ✉️ [seu-email@exemplo.com](mailto:seu-email@exemplo.com)
