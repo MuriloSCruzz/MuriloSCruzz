@@ -21,7 +21,7 @@
 
   <g class="l" style="animation-delay:.2s"><text class="m b" x="30" y="95">{</text></g>
   <g class="l" style="animation-delay:.4s"><text class="m" x="60" y="126"><tspan class="k">"nome"</tspan><tspan class="b">: </tspan><tspan class="s">"Murilo"</tspan><tspan class="b">,</tspan></text></g>
-  <g class="l" style="animation-delay:.6s"><text class="m" x="60" y="156"><tspan class="k">"curso"</tspan><tspan class="b">: </tspan><tspan class="s">"Engenharia de Software"</tspan><tspan class="b">,</tspan></text></g>
+  <g class="l" style="animation-delay:.6s"><text class="m" x="60" y="156"><tspan class="k">"curso"</tspan><tspan class="b">: </tspan><tspan class="s">"Análise e Desenvolvimento de Sistemas"</tspan><tspan class="b">,</tspan></text></g>
   <g class="l" style="animation-delay:.8s"><text class="m" x="60" y="186"><tspan class="k">"instituicao"</tspan><tspan class="b">: </tspan><tspan class="s">"FIAP"</tspan><tspan class="b">,</tspan></text></g>
   <g class="l" style="animation-delay:1s"><text class="m" x="60" y="216"><tspan class="k">"foco"</tspan><tspan class="b">: </tspan><tspan class="s">"Backend"</tspan><tspan class="b">,</tspan></text></g>
   <g class="l" style="animation-delay:1.2s"><text class="m" x="60" y="246"><tspan class="k">"linguagens"</tspan><tspan class="b">: [</tspan><tspan class="s">"Java"</tspan><tspan class="b">, </tspan><tspan class="s">"JavaScript"</tspan><tspan class="b">, </tspan><tspan class="s">"Python"</tspan><tspan class="b">],</tspan></text></g>
