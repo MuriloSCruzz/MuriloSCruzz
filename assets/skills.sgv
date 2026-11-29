@@ -1,1 +1,38 @@
-
+<svg width="900" height="80" viewBox="0 0 900 80" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tecnologias: Java, JavaScript, Python, Node.js, SQL, Oracle, Git, APIs REST, POO, React, TypeScript, Tailwind">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset=".08" stop-color="#fff"/>
+      <stop offset=".92" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="m"><rect width="900" height="80" fill="url(#fade)"/></mask>
+    <g id="set">
+      <g transform="translate(0,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">Java</text></g>
+      <g transform="translate(130,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">JavaScript</text></g>
+      <g transform="translate(260,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">Python</text></g>
+      <g transform="translate(390,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">Node.js</text></g>
+      <g transform="translate(520,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">SQL</text></g>
+      <g transform="translate(650,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">Oracle</text></g>
+      <g transform="translate(780,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">Git</text></g>
+      <g transform="translate(910,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">APIs REST</text></g>
+      <g transform="translate(1040,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">POO</text></g>
+      <g transform="translate(1170,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">React</text></g>
+      <g transform="translate(1300,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">TypeScript</text></g>
+      <g transform="translate(1430,0)"><rect width="118" height="40" y="20" rx="20" class="p"/><text x="59" y="45" class="x">Tailwind</text></g>
+    </g>
+  </defs>
+  <style>
+    .p{fill:#1e1b4b;stroke:#8b5cf6;stroke-width:1.5}
+    .x{font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:16px;font-weight:600;fill:#e9d5ff;text-anchor:middle}
+    .run{animation:scroll 30s linear infinite}
+    @keyframes scroll{to{transform:translateX(-1560px)}}
+  </style>
+  <rect width="900" height="80" rx="14" fill="#0b1020"/>
+  <g mask="url(#m)">
+    <g class="run">
+      <use href="#set"/>
+      <use href="#set" x="1560"/>
+    </g>
+  </g>
+</svg>
