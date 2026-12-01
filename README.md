@@ -40,18 +40,25 @@ modelar bancos de dados e construir APIs que funcionam de forma clara e confiáv
 ## 🚀 Projetos em destaque
 
 ### SoulPass
-preenchimento em andamento...
 
-Aplicação de terminal em **Python** integrada a banco de dados **Oracle**, com [funcionalidades: cadastro, consulta, etc.].
+Projeto desenvolvido para o Challenge da FIAP, feito para impulsionar ideias e alavancar a SoulPass com inovações e novas funcionalidades.<br/>
+A ideia consiste em uma simulação de um sistema de resgate de Vouchers, a partir de uma quantidade de pontos na plataforma. Os Vouchers possibilitam o cliente utilizá-lo como forma de pagamento para créditos de transporte, com o propósito de facilitar o processo de transferência e economizar o dinheiro para o bilhete único.
+
+Aplicação de terminal em **Python** integrada a banco de dados **Oracle**, com Cadastro, consulta, validações e cálculo de taxas.
+
 **Tecnologias:** Python, Oracle, SQL
-🔗 [Repositório](COLE_O_LINK)
+
+🔗Repositório de Python: https://github.com/NEXT-TECH-2026/COMPUTATIONAL-THINKING-USING-PYTHON-SPRINT-4.git
+
+🔗Repositório da demonstração em Front End: https://github.com/NEXT-TECH-2026/FRONT-END-DESIGN-ENGINEERING-04.git
+
 
 ### Sistema Alimenta+
 Projeto em grupo
 
 Sistema para conectar estabelecimentos de comida a ONGs que precisam de doações de alimentos, reduzindo grande parte dos desperdícios, redirecionando o alimento a quem realmente precisa dele.
 
-Sistema desenvolvido em Java com conexão ao banco Oracle e ao Front End, além de conter um protótipo desenvolvido em Python.
+Sistema desenvolvido em **Java** com conexão ao banco **Oracle** e ao **Front End**, além de conter um protótipo desenvolvido em **Python**.
 
 🔗 Repositório de python: https://github.com/NEXT-TECH-ALIMENTA-MAIS/COMPUTATIONAL-THINKING-USING-PYTHON.git<br/>
 
