@@ -46,13 +46,16 @@ Aplicação de terminal em **Python** integrada a banco de dados **Oracle**, com
 **Tecnologias:** Python, Oracle, SQL
 🔗 [Repositório](COLE_O_LINK)
 
-### Sistema de ingressos
-preenchimento em andamento...
+### Sistema Alimenta+
+Projeto em grupo
 
-Sistema em **Java** para gerenciamento de ingressos, usando **herança e polimorfismo**
-para organizar os tipos de ingresso e calcular valores sem repetir código.
-**Tecnologias:** Java
-🔗 [Repositório](COLE_O_LINK)
+Sistema para conectar estabelecimentos de comida a ONGs que precisam de doações de alimentos, reduzindo grande parte dos desperdícios, redirecionando o alimento a quem realmente precisa dele.
+
+Sistema desenvolvido em Java com conexão ao banco Oracle e ao Front End, além de conter um protótipo desenvolvido em Python.
+
+🔗 Repositório de python: https://github.com/NEXT-TECH-ALIMENTA-MAIS/COMPUTATIONAL-THINKING-USING-PYTHON.git<br/>
+
+🔗 Sistema Alimenta+ : https://alimentamais-seven.vercel.app/
 
 ## 📫 Contato
 
